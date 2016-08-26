@@ -42,11 +42,11 @@ Roadmap Starting with the newest BETA 14:
     *CAE-EXXX Solar Panels for Vorona (Inspired by Vega and Venera)  
     ==Propulsion parts==  
     *Vorona Engine (Inspired by Vega)  
-    *RCS Boom (Inspired by Cassini)
+    *RCS Boom (Inspired by Cassini)  
     ==Utility Parts==  
     *Vorona Cooling radiators (Inspired by Vega)  
     *Fomalhaut landing parachutes  
-    *Fomalhaut Heatshield and decoupler assembly
+    *Fomalhaut Heatshield and decoupler assembly  
     ==Science Parts==  
     *CAE-CCTV  Vorona Imager Camera (Inspired by Vega)  
     *Science equipment for Fomalhaut  
