@@ -1,3 +1,3 @@
 ![GroundOps](http://imgur.com/kskpDxp.png)  
   
-Roadmap goes here
+# BETA 1 - Initial Release
