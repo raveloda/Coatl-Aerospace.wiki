@@ -1,7 +1,7 @@
 ![ProbesPlus](http://imgur.com/oQNDfcv.png)  
   
 Roadmap Starting with the newest BETA 14:
-## BETA 14
+## BETA 14 - Model/Texture touch-ups
 * Redo  old models for better detail
 * Redo textures and add texture-switching functionality
 * New parts:  
@@ -26,7 +26,7 @@ Roadmap Starting with the newest BETA 14:
 	* CA-RW2 Dual Reaction Wheels  
 * Part and other tweaks
 
-## BETA 15
+## BETA 15 - First Landing!
 * Update any parts or textures as needed
 * New Parts:  
   
@@ -35,6 +35,7 @@ Roadmap Starting with the newest BETA 14:
     * CAE-200 'Vorona' Round Core (Inspired by Vega)  
     * CA80 Advanced OKTO core (Inspired by Cassini and others)  
     * CAE-L165 'Fomalhaut' Rugged Lander Core (Inspired by Venera, donated by Beale)
+    * CA-L120 'Draco' Lander Core (Hyugens)  
 #### Antenna  
     * CAE-A13 Medium Folding dish (Inspired by Mariner)  
     * CAE-A102 Vorona Medium Dish (Vega, donated by Beale)  
