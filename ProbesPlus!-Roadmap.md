@@ -23,3 +23,33 @@ Roadmap Starting with the newest BETA 14:
 	*CA-LT80 Liquid Fuel tank  
 	==Utility and Control==  
 	*CA-RW2 Dual Reaction Wheels  
+* Part and other tweaks
+
+### BETA 15
+* Update any parts or textures as needed
+* New Parts:  
+    ==Probe Cores==  
+    *CA601 'Akula' Advanced HECS core (Inspired by Juno and Kepler)  
+    *CAE-200 'Vorona' Round Core (Inspired by Vega)  
+    *CA80 Advanced OKTO core (Inspired by Cassini and others)  
+    *CAE-L165 'Fomalhaut' Rugged Lander Core (Inspired by Venera, donated by Beale)
+    ==Antenna==  
+    *CAE-A13 Medium Folding dish (Inspired by Mariner)  
+    *CAE-A102 Vorona Medium Dish (Vega, donated by Beale)  
+    *CA-AXXX Antenna Dish (Inspired by Cassini)  
+    ==Electrical==  
+    *CA-E350/Mag Solar panels (Inspired by Juno)  
+    *CAE-EXXX Solar Panels for Vorona (Inspired by Vega and Venera)  
+    ==Propulsion parts==  
+    *Vorona Engine (Inspired by Vega)  
+    *RCS Boom (Inspired by Cassini)
+    ==Utility Parts==  
+    *Vorona Cooling radiators (Inspired by Vega)  
+    *Fomalhaut landing parachutes  
+    *Fomalhaut Heatshield and decoupler assembly
+    ==Science Parts==  
+    *CAE-CCTV  Vorona Imager Camera (Inspired by Vega)  
+    *Science equipment for Fomalhaut  
+  
+more...
+    
