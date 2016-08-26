@@ -59,6 +59,34 @@ more...
 * Update any parts or textures as needed
 * New Parts: 
    
+#### Probe Cores  
+    * CA301 'Kyori' Triangular Probe (New Horizons)  
+    * CA-Q06-M 'HORUS' Large QBE Probe (TOPEX and Others)
+#### Antenna  
+    * CA-A20 Medium Folding boom Antenna (Mars Observer)  
+    * CA-A30 Large Umbrella Dish (Galileo)  
+    * CA-AXXX Phased Array Antenna (MESSENGER)
+    * CA-A600 Laser Antenna (LADEE)  
+#### Electrical  
+    * CA-EXXX Single/Double Roll-up Solar Panels (Hubble)  
 #### Science Parts  
-    * CA-RITA Alternate Telescope for DMagic
-    * 
+    ==DMagic Parts==  
+    * CA-RITA Alternate Telescope
+    * CA-SOMOS Soil Moisture Sensor (SMAP)  
+    * CA-SOPAK Solar Particle collectors (Inspired by Genesis and Beagle)  
+    * GORESat (MEtOP and DSCOVR)  
+    * Alternate Magnetometer (Several Designs)
+      
+    ==SCANSat Part==  
+    * Low-Res RADAR Altimeter (TOPEX)  
+    * High-Res Laser Altimeter (Mars Global Surveyor, MESSENGER)  
+    * Biome scanner (Mars Missions)  
+      
+    ==Stock Science==  
+    * CA-SC101 Mystery Goo  
+    * CA-SCXXX Atmospheric Sensor 
+      
+    ==New Experiments==  
+    * Solar Observation Science (OSO and others)
+      
+    * A number of alternate models for current experiments may also be added
