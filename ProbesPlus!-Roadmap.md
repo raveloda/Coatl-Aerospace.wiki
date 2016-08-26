@@ -51,5 +51,8 @@ Roadmap Starting with the newest BETA 14:
     *CAE-CCTV  Vorona Imager Camera (Inspired by Vega)  
     *Science equipment for Fomalhaut  
   
-more...
-    
+more...  
+#### BETA 16 - Science part 2
+* Update any parts or textures as needed
+* New Parts:  
+TBW  
