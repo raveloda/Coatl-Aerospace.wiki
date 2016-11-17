@@ -16,7 +16,7 @@ First Landing will include the first set of lander parts in order for me to lear
     * CAE-L165 'Fomalhaut' Rugged Lander Core (Inspired by Venera, donated by Beale)
     * CA-L120 'Draco' Lander Core (Hyugens)  
 #### Antenna  
-    * CAE-A13 Medium Folding dish (Inspired by Mariner)  
+      
     * CAE-A102 Vorona Medium Dish (Vega, donated by Beale)  
     * CA-AXXX Antenna Dish (Inspired by Cassini)  
 #### Electrical  
@@ -86,6 +86,7 @@ This update will have new science parts and will add compatibility to mods like 
 #### Antenna  
 	* CA-A200 Quetzal Dish (Inspired by Pioneer 10, re-design)  
 	* CA-A500 Tatsujin Dish (Inspired by MAVEN)  
+        * CAE-A13 Medium Folding dish (Inspired by Mariner)  
 #### Electrical  
 	* CA-E400MG 1x2 Solar Panels (Inspired by MAVEN)  
 	* CA-E320/340 Solar Panels (Inspired by Venus/Mars Express)  
@@ -97,6 +98,7 @@ This update will have new science parts and will add compatibility to mods like 
 	* CA-MV15 "Trident" MP Engine (Inspired by MAVEN)  
 	* CA-MT170 Monopropellant Tank (Inspired by MAVEN)  
 	* CA-LT80 Liquid Fuel tank  
+        * Mariner-inspired "Jib" MP Engine
 #### Utility and Control  
 	* CA-RW2 Dual Reaction Wheels  
 * Part and other tweaks
