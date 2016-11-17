@@ -35,8 +35,11 @@ First Landing will include the first set of lander parts in order for me to lear
   
 more...  
   
-## BETA 16 - Science part 2
+## BETA 16 - Science part 2 
+This update will have new science parts and will add compatibility to mods like SCANSat. There are other mods being considered like Tarsier and/or CactEye telescopes. 
+ 
 * Update any parts or textures as needed
+* Add new science definition results and new biome support
 * New Parts: 
    
 #### Probe Cores  
@@ -71,7 +74,7 @@ more...
       
     * A number of alternate models for current experiments may also be added 
  
-#Released 
+#Completed 
  
 ## BETA 14 - Model/Texture touch-ups
 * Redo  old models for better detail
