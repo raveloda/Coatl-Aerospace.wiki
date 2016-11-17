@@ -1,9 +1,11 @@
 ![ProbesPlus](http://imgur.com/oQNDfcv.png)  
   
-Roadmap Starting with the newest BETA 14:
+Roadmap. Milestones completed are at the end of the list
 
 
-## BETA 15 - First Landing!
+## BETA 15 - First Landing! 
+First Landing will include the first set of lander parts in order for me to learn all the nuances of their setup in KSP. There are a number of Missions combining orbiters and lander that I want to to eventually make, the first of which will be in this update. 
+ 
 * Update any parts or textures as needed
 * New Parts:  
   
