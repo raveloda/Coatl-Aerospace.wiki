@@ -12,19 +12,26 @@ First Landing will include the first set of lander parts in order for me to lear
 #### Probe Cores  
     * CAE-200 'Vorona' Round Core (Inspired by Vega)  
     * CAE-L165 'Fomalhaut' Rugged Lander Core (Inspired by Venera, donated by Beale)
+    * 'Landvermesser' Lander Core (Inspired by Surveyor)
 #### Antenna  
     * CAE-A102 Vorona Medium Dish (Vega, donated by Beale)  
+    * Landvermesser planar array antenna and solar panel  
 #### Electrical  
     * CAE-EXXX Solar Panels for Vorona (Inspired by Vega and Venera) 
+    * Landvermesser battery  
 #### Propulsion parts  
-    * Vorona Engine (Inspired by Vega)  
-    * RCS Boom (Inspired by Cassini)  
+    * Vorona Engine and Fuel tank (Inspired by Vega)  
+    * Landvermesser Vernier  
+    * Landvermesser Solid Retromotor  
 #### Utility Parts  
     * Vorona Cooling radiators (Inspired by Vega)  
     * Fomalhaut landing parachutes  
     * Fomalhaut Heatshield and decoupler assembly  
 #### Science Parts  
     * CAE-CCTV  Vorona Imager Camera (Inspired by Vega)  
+    * Vorona Magnetometer  
+    * Landvermesser soil scoop  
+    * Landvermesser landing site survey camera  
     * Science equipment for Fomalhaut  
   
 more...  
@@ -36,6 +43,7 @@ In trying to make smaller updates, this one will be just be Cassini and Juno if 
     * CA80 Advanced OKTO core (Inspired by Cassini and others) 
     * CA-L120 'Draco' Lander Core (Hyugens) 
     * CA-AXXX Antenna Dish (Inspired by Cassini)  
+    * RCS Boom (Inspired by Cassini) 
     * CA-E350/Mag Solar panels (Inspired by Juno) 
   
 ## BETA 17 - Prototype Missions
