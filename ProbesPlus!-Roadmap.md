@@ -4,23 +4,17 @@ Roadmap. Milestones completed are at the end of the list
 
 
 ## BETA 15 - First Landing! 
-First Landing will include the first set of lander parts in order for me to learn all the nuances of their setup in KSP. There are a number of Missions combining orbiters and lander that I want to to eventually make, the first of which will be in this update. 
+First Landing will include the first set of lander parts in order for me to learn all the nuances of their setup in KSP. First release of Missions combining orbiters and lander that I want to to eventually make. 
  
 * Update any parts or textures as needed
 * New Parts:  
   
 #### Probe Cores  
-    * CA601 'Akula' Advanced HECS core (Inspired by Juno and Kepler)  
     * CAE-200 'Vorona' Round Core (Inspired by Vega)  
-    * CA80 Advanced OKTO core (Inspired by Cassini and others)  
     * CAE-L165 'Fomalhaut' Rugged Lander Core (Inspired by Venera, donated by Beale)
-    * CA-L120 'Draco' Lander Core (Hyugens)  
 #### Antenna  
-      
     * CAE-A102 Vorona Medium Dish (Vega, donated by Beale)  
-    * CA-AXXX Antenna Dish (Inspired by Cassini)  
 #### Electrical  
-    * CA-E350/Mag Solar panels (Inspired by Juno)  
     * CAE-EXXX Solar Panels for Vorona (Inspired by Vega and Venera) 
 #### Propulsion parts  
     * Vorona Engine (Inspired by Vega)  
@@ -35,7 +29,19 @@ First Landing will include the first set of lander parts in order for me to lear
   
 more...  
   
-## BETA 16 - Science part 2 
+## BETA 16 - Gas Giant Missions
+In trying to make smaller updates, this one will be just be Cassini and Juno if time permits  
+  
+    * CA601 'Akula' Advanced HECS core (Inspired by Juno and Kepler)
+    * CA80 Advanced OKTO core (Inspired by Cassini and others) 
+    * CA-L120 'Draco' Lander Core (Hyugens) 
+    * CA-AXXX Antenna Dish (Inspired by Cassini)  
+    * CA-E350/Mag Solar panels (Inspired by Juno) 
+  
+## BETA 17 - Prototype Missions
+This next BETA release will concentrate on some suggested/prototype missions as voted by players in last year's poll. One of them will be the Surveyor Planetary Lander, also know as the Voyager '73 Mars mission. This was essentially a Mariner 9 orbiter with a re-entry aeroshell carrying a modified and upgraded Surveyor, launched in a pair aboard a Saturn V. The mission was scrapped, but the name was used in the Voyager 1 & 2 fly-by mission. The proposed Mars mission eventually returned as the famous Viking orbiters. 
+
+## BETA 18 - Science part 2 
 This update will have new science parts and will add compatibility to mods like SCANSat. There are other mods being considered like Tarsier and/or CactEye telescopes. 
  
 * Update any parts or textures as needed
