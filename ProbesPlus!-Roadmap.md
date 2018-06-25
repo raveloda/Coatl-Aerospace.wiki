@@ -3,6 +3,21 @@
 Roadmap. Milestones completed are at the end of the list
 
 
+ 
+  
+## BETA 17 - Mariner - Viking
+    * Mariner orbiters 3-9  
+    * Viking Orbiter  
+    * Viking Lander  
+  
+## BETA 18 - Soviet Update
+    * Propulsion updates  
+    * Luna  
+    * Lunokhod  
+    * (Maybe) Mars 96  
+
+# Completed 
+
 ## BETA 15 - First Landing! 
 First Landing will include the first set of lander parts in order for me to learn all the nuances of their setup in KSP. First release of Missions combining orbiters and lander that I want to to eventually make. 
  
@@ -45,20 +60,7 @@ In trying to make smaller updates, this one will be just be Cassini and Juno if 
     * CA-AXXX Antenna Dish (Inspired by Cassini)  
     * RCS Boom (Inspired by Cassini) 
     * CA-E350/Mag Solar panels (Inspired by Juno) 
-  
-## BETA 17 - Mariner - Viking
-    * Mariner orbiters 3-9  
-    * Viking Orbiter  
-    * Viking Lander  
-  
-## BETA 18 - Soviet Update
-    * Propulsion updates  
-    * Luna  
-    * Lunokhod  
-    * (Maybe) Mars 96  
 
-# Completed 
- 
 ## BETA 14 - Model/Texture touch-ups
 * Redo  old models for better detail
 * Redo textures and add texture-switching functionality
