@@ -46,49 +46,18 @@ In trying to make smaller updates, this one will be just be Cassini and Juno if 
     * RCS Boom (Inspired by Cassini) 
     * CA-E350/Mag Solar panels (Inspired by Juno) 
   
-## BETA 17 - Prototype Missions
-This next BETA release will concentrate on some suggested/prototype missions as voted by players in last year's poll. One of them will be the Surveyor Planetary Lander, also know as the Voyager '73 Mars mission. This was essentially a Mariner 9 orbiter with a re-entry aeroshell carrying a modified and upgraded Surveyor, launched in a pair aboard a Saturn V. The mission was scrapped, but the name was used in the Voyager 1 & 2 fly-by mission. The proposed Mars mission eventually returned as the famous Viking orbiters. 
+## BETA 17 - Mariner - Viking
+    * Mariner orbiters 3-9  
+    * Viking Orbiter  
+    * Viking Lander  
+  
+## BETA 18 - Soviet Update
+    * Propulsion updates  
+    * Luna  
+    * Lunokhod  
+    * (Maybe) Mars 96  
 
-## BETA 18 - Science part 2 
-This update will have new science parts and will add compatibility to mods like SCANSat. There are other mods being considered like Tarsier and/or CactEye telescopes. 
- 
-* Update any parts or textures as needed
-* Add new science definition results and new biome support
-* New Parts: 
-   
-#### Probe Cores  
-    * CA301 'Kyori' Triangular Probe (New Horizons)  
-    * CA-Q06-M 'HORUS' Large QBE Probe (TOPEX and Others)
-#### Antenna  
-    * CA-A20 Medium Folding boom Antenna (Mars Observer)  
-    * CA-A30 Large Umbrella Dish (Galileo)  
-    * CA-AXXX Phased Array Antenna (MESSENGER)
-    * CA-A600 Laser Antenna (LADEE)  
-#### Electrical  
-    * CA-EXXX Single/Double Roll-up Solar Panels (Hubble)  
-#### Science Parts  
-    ==DMagic Parts==  
-    * CA-RITA Alternate Telescope
-    * CA-SOMOS Soil Moisture Sensor (SMAP)  
-    * CA-SOPAK Solar Particle collectors (Inspired by Genesis and Beagle)  
-    * GORESat (MEtOP and DSCOVR)  
-    * Alternate Magnetometer (Several Designs)
-      
-    ==SCANSat Part==  
-    * Low-Res RADAR Altimeter (TOPEX)  
-    * High-Res Laser Altimeter (Mars Global Surveyor, MESSENGER)  
-    * Biome scanner (Mars Missions)  
-      
-    ==Stock Science==  
-    * CA-SC101 Mystery Goo  
-    * CA-SCXXX Atmospheric Sensor 
-      
-    ==New Experiments==  
-    * Solar Observation Science (OSO and others)
-      
-    * A number of alternate models for current experiments may also be added 
- 
-#Completed 
+# Completed 
  
 ## BETA 14 - Model/Texture touch-ups
 * Redo  old models for better detail
